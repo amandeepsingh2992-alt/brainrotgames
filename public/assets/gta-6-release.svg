@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Neon coastal city at dusk</title>
+  <desc id="desc">An original editorial illustration of a palm-lined coastal city skyline in sunset colors.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#25375a"/><stop offset=".53" stop-color="#d66c71"/><stop offset="1" stop-color="#f4b46b"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#3a6371"/><stop offset="1" stop-color="#182c3a"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#sky)"/><circle cx="845" cy="215" r="92" fill="#ffd995" opacity=".92"/><path d="M0 410h1200v265H0z" fill="url(#water)"/>
+  <path d="M0 389h80v-65h53v65h28v-111h66v111h57v-84h51v84h30V286h83v103h49v-60h62v60h35V240h78v149h39v-88h56v88h36V290h77v99h48v-56h67v56h52v286H0z" fill="#263344"/>
+  <path d="M0 450h1200M0 510h1200M0 574h1200" stroke="#83a5a4" stroke-opacity=".28" stroke-width="3"/><path d="M735 404l-28 156m31-150 22 150m-33-136-48-47m54 45 58-52m-58 43-2-79m-2 70-52-7m62 11 62-4" fill="none" stroke="#192d31" stroke-width="12" stroke-linecap="round"/>
+  <path d="M82 501h178m-144 33h205m505-14h168m-123 37h207" stroke="#f5c784" stroke-opacity=".55" stroke-width="5"/>
+  <rect x="45" y="48" width="386" height="64" rx="6" fill="#111a24" fill-opacity=".78"/><text x="72" y="91" fill="#fff" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="5">RELEASE &amp; PLATFORMS</text>
+</svg>

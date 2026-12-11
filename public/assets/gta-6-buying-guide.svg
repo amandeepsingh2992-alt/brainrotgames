@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Game purchase checklist illustration</title>
+  <desc id="desc">An original illustration of a game controller beside a checklist and a digital download symbol.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f1e5d4"/><stop offset="1" stop-color="#d8e6dc"/></linearGradient><linearGradient id="pad" x2="0" y2="1"><stop stop-color="#324d56"/><stop offset="1" stop-color="#172a36"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#bg)"/><circle cx="260" cy="232" r="147" fill="#efb765" opacity=".48"/><circle cx="950" cy="460" r="196" fill="#a6c4b5" opacity=".42"/>
+  <rect x="516" y="100" width="470" height="410" rx="28" fill="#fffdf8" stroke="#273a40" stroke-width="16"/><text x="570" y="164" fill="#26343a" font-family="Arial,sans-serif" font-size="34" font-weight="700">BEFORE YOU BUY</text>
+  <g fill="none" stroke="#487764" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="m575 225 16 17 30-36"/><path d="m575 310 16 17 30-36"/><path d="m575 395 16 17 30-36"/></g><g stroke="#a7b0aa" stroke-width="12" stroke-linecap="round"><path d="M644 232h267"/><path d="M644 317h230"/><path d="M644 402h250"/></g>
+  <path d="M174 474c20-83 59-116 106-105l66 18 64-18c47-11 86 22 106 105l10 42c6 25-17 43-38 29l-78-51H282l-78 51c-21 14-44-4-38-29z" fill="url(#pad)" stroke="#203139" stroke-width="12"/><path d="M267 411v76m-38-38h76" stroke="#f7ead1" stroke-width="15" stroke-linecap="round"/><circle cx="418" cy="427" r="14" fill="#e4775b"/><circle cx="455" cy="461" r="14" fill="#efbb65"/><path d="M1050 200v159m-55-55 55 55 55-55" fill="none" stroke="#bd654f" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M1002 382h96" stroke="#bd654f" stroke-width="16" stroke-linecap="round"/>
+  <rect x="46" y="48" width="398" height="64" rx="6" fill="#172a36"/><text x="72" y="91" fill="#fff" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="5">EDITION BUYER'S GUIDE</text>
+</svg>

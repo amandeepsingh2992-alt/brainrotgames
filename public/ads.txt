@@ -1,2 +1,1 @@
-# No third-party advertising sellers are currently authorized for BrainrotGames.
-# Add only the seller details supplied by the site's own advertising account after approval.
+google.com, pub-1559302511010806, DIRECT, f08c47fec0942fa0
